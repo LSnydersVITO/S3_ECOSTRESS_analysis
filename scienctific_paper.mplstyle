@@ -1,0 +1,17 @@
+font.size: 12
+font.family: serif
+font.serif: Times New Roman
+savefig.dpi: 600
+savefig.format: tiff
+savefig.bbox: tight
+
+axes.titlesize: 12
+axes.labelsize: 12
+xtick.labelsize: 10
+ytick.labelsize: 10
+legend.fontsize: 12
+
+lines.linewidth: 2
+lines.markersize: 6
+
+figure.figsize: 7.48, 2.81

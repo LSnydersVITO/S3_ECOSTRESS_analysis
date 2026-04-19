@@ -1,0 +1,10 @@
+{ "validation_folder": "/vitodata/aries/validation_data",
+  "region": "flanders",
+  "satellite": "Ecostress",
+  "sample_folder": "/data/tir_vol1/louis/Sen_ET/flanders_earthdata_2019_2024/Ecostress/",
+  "csv_file_temp": "/vitodata/aries/validation_data/flanders/Ecostress/all_data_sample_1.csv",
+  "pickle_file": "/data/tir_vol1/louis/Sen_ET/flanders_earthdata_2019_2024/Ecostress/large_sample.pkl",
+  "pickle_files": ["/data/tir_vol1/louis/Sen_ET/flanders_earthdata_2019_2024/Ecostress/all_data_1.pkl",
+                   "/data/tir_vol1/louis/Sen_ET/flanders_earthdata_2019_2024/Ecostress/all_data_2.pkl",
+                   "/data/tir_vol1/louis/Sen_ET/flanders_earthdata_2019_2024/Ecostress/all_data_3.pkl"]
+}
